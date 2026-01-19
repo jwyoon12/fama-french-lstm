@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+dist/
+build/
+
+# Data and Artifacts (Exclude large data files and checkpoints)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+models/checkpoints/
+*.pth
+*.h5
+*.joblib
+
+# VS Code / IDE
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# System
+.DS_Store
+Thumbs.db
+
+# Results (Exclude generated plots, keep md summaries)
+results/*.png
+results/*.pdf
+results/*.jpg
+!results/*.md
